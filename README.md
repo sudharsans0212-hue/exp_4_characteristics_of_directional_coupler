@@ -58,20 +58,21 @@ P4 = Port 3 Output (P2 is input) [P1 is matched termination]
 ---
 ## Calculation
 
-Instertion Loss (dB) = P1-P2
-
-Coupling Factor (dB) = P1-P3
-
-Isolation (dB) = P1-P4
-
-Directivity (dB) = P3-P4
+1. Using the average readings (Pi taken as the 0 dB reference):
+2. C = 0.0 – (–19.9) = 19.9 dB
+3. IL = 0.0 – (–1.05) = 1.05 dB
+4. I = 0.0 – (–31.75) = 31.75 dB
+5.D = I – C = 31.75 – 19.9 = 11.85 dB
 
 ---
 
 ## Observation
 
-*(Include your own calculation relevant to the experiment.)*
+<img width="1053" height="235" alt="image" src="https://github.com/user-attachments/assets/5a609cba-038c-4caf-969c-1a3474b441a8" />
 
+## MODEL GRAPH AND ACTUAL GRAPH
+
+<img width="1050" height="417" alt="image" src="https://github.com/user-attachments/assets/078ef7f9-00a3-4197-97b5-5903a54477f5" />
 
 ## Precautions
 
@@ -83,4 +84,4 @@ Directivity (dB) = P3-P4
 
 ## Conclusion
 
-*(Write your own.)*
+The characteristics of the given microwave directional coupler were measured. Coupling Factor C = 19.9 dB (close to its rated 20 dB coupling), Insertion Loss IL = 1.05 dB, Isolation I = 31.75 dB, and Directivity D = 11.85 dB, values that are consistent with a typical two–hole X–band waveguide directional coupler.
